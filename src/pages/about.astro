@@ -1,0 +1,126 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Layout title="Nosotros | LUMIÈRE Patisserie">
+  <Header lang="es" />
+  <div class="grain-overlay"></div>
+  <main class="pt-24">
+    <section class="relative min-h-[80vh] flex items-center justify-center overflow-hidden px-margin-mobile">
+      <div class="max-w-4xl text-center space-y-12 z-10">
+        <span class="font-label-sm text-label-sm uppercase tracking-widest text-on-primary-container">Notre Philosophie</span>
+        <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg italic leading-tight text-primary">
+          "La excelencia artesanal no es una meta, sino una conversación silenciosa entre el panadero y la harina."
+        </h1>
+        <div class="w-16 h-px bg-outline-variant mx-auto"></div>
+        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+          En LUMIÈRE, creemos que cada dona cuenta una historia de paciencia, precisión y la búsqueda pura de la belleza.
+        </p>
+      </div>
+      <div class="absolute -top-20 -right-20 w-96 h-96 bg-secondary-fixed/10 blur-[100px] rounded-full"></div>
+      <div class="absolute -bottom-20 -left-20 w-96 h-96 bg-primary-fixed/10 blur-[100px] rounded-full"></div>
+    </section>
+
+    <section class="py-section-padding-lg max-w-container-max mx-auto px-margin-mobile">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+        <div class="md:col-span-7">
+          <div class="aspect-[4/5] relative overflow-hidden rounded-lg luxury-shadow group">
+            <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=1200&q=80" alt="Nuestro Atelier" />
+          </div>
+        </div>
+        <div class="md:col-span-5 md:pl-12 space-y-8">
+          <h2 class="font-headline-lg text-headline-lg text-primary">Nuestro Atelier en Guatemala</h2>
+          <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            En el corazón de la Ciudad de Guatemala, nuestro atelier es un santuario donde la tradición francesa se encuentra con el alma centroamericana. Aquí, el bullicio de la ciudad se desvanece, reemplazado por el meticuloso glaseado de cada dona y el aroma embriagador del cacao guatemalteco.
+          </p>
+          <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            No solo horneamos; creamos momentos de perfección efímera. Cada dona es una obra maestra de temperatura, textura y sabor.
+          </p>
+          <div class="pt-6">
+            <a href="/orders" class="inline-block border border-secondary text-secondary px-8 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-secondary hover:text-on-secondary transition-all duration-500">Visitar el Atelier</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-section-padding-lg bg-surface-container-low/50">
+      <div class="max-w-container-max mx-auto px-margin-mobile">
+        <div class="text-center mb-16">
+          <span class="font-label-sm text-label-sm uppercase tracking-widest text-on-primary-container">Ingredientes</span>
+          <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mt-4">Los Ingredientes Secretos</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+          <div class="bg-white p-12 rounded-xl luxury-shadow hover:-translate-y-2 transition-all duration-500">
+            <div class="text-secondary mb-6">
+              <span class="material-symbols-outlined text-4xl">eco</span>
+            </div>
+            <h3 class="font-headline-md text-headline-md text-primary mb-4">Cacao Ancestral</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+              Obtenido directamente de cooperativas de una sola finca en Alta Verapaz, nuestro chocolate lleva las notas profundas y afrutadas de las tierras altas guatemaltecas.
+            </p>
+          </div>
+          <div class="bg-white p-12 rounded-xl luxury-shadow hover:-translate-y-2 transition-all duration-500">
+            <div class="text-secondary mb-6">
+              <span class="material-symbols-outlined text-4xl">water_drop</span>
+            </div>
+            <h3 class="font-headline-md text-headline-md text-primary mb-4">Crema Añeja</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+              Usamos solo mantequilla fermentada de alto contenido graso, reposada por 48 horas para desarrollar el perfil complejo y nuez esencial para nuestras donas artesanales.
+            </p>
+          </div>
+          <div class="bg-white p-12 rounded-xl luxury-shadow hover:-translate-y-2 transition-all duration-500">
+            <div class="text-secondary mb-6">
+              <span class="material-symbols-outlined text-4xl">local_florist</span>
+            </div>
+            <h3 class="font-headline-md text-headline-md text-primary mb-4">Vainilla de Orquídea</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+              Nuestras vainas de vainilla son polinizadas a mano y curadas al sol, proporcionando una aromaticidad floral que los sintéticos jamás podrían imitar.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="h-[60vh] relative overflow-hidden flex items-center justify-center">
+      <div class="absolute inset-0 z-0">
+        <img class="w-full h-full object-cover" src="/pastel-rico.png" alt="Donas artesanales" />
+        <div class="absolute inset-0 bg-primary/20 backdrop-blur-[2px]"></div>
+      </div>
+      <div class="relative z-10 text-center text-white px-margin-mobile">
+        <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8 italic">Creando lo Luminoso.</h2>
+        <div class="w-24 h-px bg-white mx-auto"></div>
+      </div>
+    </section>
+
+    <section class="py-section-padding-lg max-w-container-max mx-auto px-margin-mobile">
+      <div class="max-w-3xl mx-auto space-y-12 text-center">
+        <h2 class="font-headline-lg text-headline-lg text-primary">Nuestra Historia</h2>
+        <div class="space-y-6 font-body-lg text-body-lg text-on-surface-variant leading-relaxed text-justify md:text-center">
+          <p>
+            LUMIÈRE nació de un deseo simple: llevar los estándares sin concesiones de la alta pastelería francesa a nuestra vibrante tierra natal. Lo que comenzó como una cocina boutique en 2018 se ha convertido en un destino para aquellos que buscan lo extraordinario en lo cotidiano.
+          </p>
+          <p>
+            El nombre LUMIÈRE refleja nuestra obsesión con la luz—cómo incide sobre una dona perfectamente glaseada, cómo llena nuestro espacio de trabajo al amanecer, y cómo un solo bocado puede iluminar el día de alguien. Seguimos siendo un negocio familiar, artesanal y profundamente comprometido con nuestro oficio.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+
+  <style>
+    .grain-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 99;
+      opacity: 0.03;
+      background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+    }
+  </style>
+</Layout>

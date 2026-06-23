@@ -1,0 +1,97 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Layout title="LUMIÈRE Patisserie | Repostería Artesanal de Lujo">
+  <Header lang="es" />
+  <main class="pt-24">
+    <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=1920&q=80" alt="Donas artesanales" />
+        <div class="absolute inset-0 bg-black/20"></div>
+      </div>
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-section-padding-lg relative z-10 text-center">
+        <div class="max-w-3xl mx-auto">
+          <span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary-fixed block mb-6">Desde 2024</span>
+          <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-8">Donde la Tradición Francesa<br/>Encuentra el Alma Guatemalteca</h1>
+          <p class="font-body-lg text-body-lg text-white/80 mb-10 max-w-xl mx-auto">Descubra nuestra exclusiva selección de donas artesanales, elaboradas con los ingredientes más finos y una técnica sin concesiones.</p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="/menu" class="inline-block bg-primary text-white font-label-md text-label-md px-10 py-5 uppercase tracking-widest hover:bg-opacity-90 transition-all">Explorar Menú</a>
+            <a href="/orders" class="inline-block border border-white/30 text-white font-label-md text-label-md px-10 py-5 uppercase tracking-widest hover:bg-white/10 transition-all">Pedidos Especiales</a>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent"></div>
+    </section>
+
+    <section class="py-section-padding-lg bg-surface">
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-section-padding-lg">
+        <div class="text-center mb-16">
+          <span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Selección de Autor</span>
+          <h2 class="font-headline-lg text-headline-lg text-primary mt-4">Nuestras Donas Artesanales</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+          <div class="group luxury-shadow bg-surface-container-lowest overflow-hidden transition-all duration-500 hover:-translate-y-2">
+            <div class="relative aspect-square overflow-hidden image-zoom">
+              <img class="w-full h-full object-cover transition-transform duration-700" src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&q=80" alt="Dona Artesanal" />
+              <div class="absolute top-4 right-4 bg-secondary-fixed text-on-secondary-fixed-variant px-3 py-1 font-label-sm text-label-sm">SIGNATURA</div>
+            </div>
+            <div class="p-8">
+              <div class="flex justify-between items-start mb-4">
+                <h3 class="font-headline-md text-headline-md text-primary">Lumière Noire</h3>
+                <span class="font-headline-md text-headline-md text-secondary">Q45</span>
+              </div>
+              <p class="text-on-surface-variant font-body-md text-body-md mb-6">Ganache de chocolate belga 70%, escamas de oro de 24k y sal de Maldon sobre brioche de 48 horas.</p>
+              <a href="/menu" class="block w-full border border-primary py-3 font-label-md text-label-md uppercase tracking-widest text-center hover:bg-primary hover:text-white transition-all">Descubrir</a>
+            </div>
+          </div>
+          <div class="group luxury-shadow bg-surface-container-lowest overflow-hidden transition-all duration-500 hover:-translate-y-2">
+            <div class="relative aspect-square overflow-hidden image-zoom">
+              <img class="w-full h-full object-cover transition-transform duration-700" src="https://images.unsplash.com/photo-1612206986633-304505f6ef91?w=800&q=80" alt="Dona Artesanal" />
+            </div>
+            <div class="p-8">
+              <div class="flex justify-between items-start mb-4">
+                <h3 class="font-headline-md text-headline-md text-primary">Rosa Silvestre</h3>
+                <span class="font-headline-md text-headline-md text-secondary">Q40</span>
+              </div>
+              <p class="text-on-surface-variant font-body-md text-body-md mb-6">Glaseado natural de hibisco y rosas, pétalos orgánicos y lluvia de pistacho iraní. Perfil floral y delicado.</p>
+              <a href="/menu" class="block w-full border border-primary py-3 font-label-md text-label-md uppercase tracking-widest text-center hover:bg-primary hover:text-white transition-all">Descubrir</a>
+            </div>
+          </div>
+          <div class="group luxury-shadow bg-surface-container-lowest overflow-hidden transition-all duration-500 hover:-translate-y-2">
+            <div class="relative aspect-square overflow-hidden image-zoom">
+              <img class="w-full h-full object-cover transition-transform duration-700" src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&q=80" alt="Dona Artesanal" />
+            </div>
+            <div class="p-8">
+              <div class="flex justify-between items-start mb-4">
+                <h3 class="font-headline-md text-headline-md text-primary">Citrus Bliss</h3>
+                <span class="font-headline-md text-headline-md text-secondary">Q42</span>
+              </div>
+              <p class="text-on-surface-variant font-body-md text-body-md mb-6">Crema de maracuyá artesanal, glaseado de cítricos locales y naranja sanguina deshidratada. Frescura pura.</p>
+              <a href="/menu" class="block w-full border border-primary py-3 font-label-md text-label-md uppercase tracking-widest text-center hover:bg-primary hover:text-white transition-all">Descubrir</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-section-padding-lg bg-primary-container text-white overflow-hidden relative">
+      <div class="absolute right-0 top-0 opacity-10 translate-x-1/4 -translate-y-1/4 pointer-events-none">
+        <span class="font-display-lg text-[200px] leading-none select-none">LUMIÈRE</span>
+      </div>
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-section-padding-lg relative z-10">
+        <div class="max-w-xl">
+          <h2 class="font-headline-lg text-headline-lg mb-6">Únete a nuestra Maison</h2>
+          <p class="font-body-lg text-body-lg text-on-primary-container mb-10">Recibe invitaciones exclusivas a catas privadas y lanzamientos de temporada.</p>
+          <form class="flex flex-col md:flex-row gap-4">
+            <input class="bg-transparent border-b border-on-primary-container/30 focus:border-white py-4 flex-grow outline-none text-body-md transition-all placeholder:text-on-primary-container/50" placeholder="Tu correo electrónico" type="email" />
+            <button class="bg-white text-primary px-10 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-secondary hover:text-white transition-all">Suscribirse</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>
