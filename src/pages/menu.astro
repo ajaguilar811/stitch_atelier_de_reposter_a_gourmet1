@@ -2,6 +2,7 @@
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import donaRosada from "../assets/dona-rosada.png";
 ---
 
 <Layout title="LUMIÈRE Patisserie | Menú Gourmet">
@@ -59,7 +60,7 @@ import Footer from "../components/Footer.astro";
             </div>
             <div class="group luxury-shadow bg-surface-container-lowest overflow-hidden transition-all duration-500 hover:-translate-y-2">
               <div class="relative aspect-square overflow-hidden image-zoom">
-                <img class="w-full h-full object-cover transition-transform duration-700" src="/dona-rosada.png" alt="Rosa Silvestre" />
+                <img class="w-full h-full object-cover transition-transform duration-700" src={donaRosada.src} alt="Rosa Silvestre" />
               </div>
               <div class="p-8">
                 <div class="flex justify-between items-start mb-4">
