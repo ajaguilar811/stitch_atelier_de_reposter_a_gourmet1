@@ -87,6 +87,8 @@
   --text-body-lg--font-weight: 400;
 
   --spacing-section-padding-lg: 120px;
+  --spacing-section-padding-md: 80px;
+  --spacing-section-padding-sm: 60px;
   --spacing-margin-mobile: 20px;
   --spacing-container-max: 1200px;
   --spacing-gutter: 24px;

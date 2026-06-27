@@ -8,48 +8,48 @@ import donaRosada from "../assets/dona-rosada.png";
 <Layout title="LUMIÈRE Patisserie | Menú Gourmet">
   <Header lang="es" />
   <main class="pt-24">
-    <section class="relative h-[80vh] flex items-center overflow-hidden">
+    <section class="relative h-[60vh] md:h-[80vh] flex items-center overflow-hidden">
       <div class="absolute inset-0 z-0">
         <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=1920&q=80" alt="Donas Gourmet" />
         <div class="absolute inset-0 bg-black/10"></div>
       </div>
       <div class="max-w-container-max mx-auto px-margin-mobile md:px-section-padding-lg relative z-10 w-full">
-        <div class="max-w-2xl bg-white/10 backdrop-blur-md p-unit md:p-12 rounded-lg border border-white/20">
+        <div class="max-w-2xl bg-white/10 backdrop-blur-md p-4 md:p-12 rounded-lg border border-white/20">
           <span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary-fixed block mb-4">Colección 2024</span>
           <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6">El Arte de la Alta Repostería</h1>
-          <p class="font-body-lg text-body-lg text-white/90 mb-8 max-w-lg">Descubre nuestra exclusiva selección de donas de autor, donde la técnica francesa se encuentra con los ingredientes más finos de Guatemala.</p>
-          <a class="inline-block bg-primary text-white font-label-md text-label-md px-10 py-5 transition-all duration-300 hover:bg-opacity-90 hover:tracking-widest" href="#menu">EXPLORAR MENÚ</a>
+          <p class="font-body-md md:text-body-lg text-body-md md:body-lg text-white/90 mb-8 max-w-lg">Descubre nuestra exclusiva selección de donas de autor, donde la técnica francesa se encuentra con los ingredientes más finos de Guatemala.</p>
+          <a class="inline-block bg-primary text-white font-label-md text-label-md px-8 md:px-10 py-4 md:py-5 transition-all duration-300 hover:bg-opacity-90 hover:tracking-widest" href="#menu">EXPLORAR MENÚ</a>
         </div>
       </div>
     </section>
 
-    <section class="py-section-padding-lg bg-surface" id="menu">
+    <section class="py-section-padding-sm md:py-section-padding-lg bg-surface" id="menu">
       <div class="max-w-container-max mx-auto px-margin-mobile md:px-section-padding-lg">
-        <div class="flex flex-col md:flex-row justify-between items-end gap-gutter mb-16 border-b border-outline-variant pb-8">
+        <div class="flex flex-col md:flex-row justify-between items-end gap-gutter mb-10 md:mb-16 border-b border-outline-variant pb-6 md:pb-8">
           <div>
             <h2 class="font-headline-lg text-headline-lg text-primary mb-2">Carta Gourmet</h2>
             <p class="text-on-surface-variant">Filtrar por perfil de sabor</p>
           </div>
-          <div class="flex flex-wrap gap-4 mt-6 md:mt-0">
-            <a href="/orders#perfil" class="px-6 py-2 rounded-full border border-secondary bg-secondary text-white font-label-md text-label-md transition-all inline-block">Todos</a>
-            <a href="/orders#perfil" class="px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-md text-label-md transition-all hover:border-secondary hover:text-secondary inline-block">Floral</a>
-            <a href="/orders#perfil" class="px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-md text-label-md transition-all hover:border-secondary hover:text-secondary inline-block">Chocolate</a>
-            <a href="/orders#perfil" class="px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-md text-label-md transition-all hover:border-secondary hover:text-secondary inline-block">Frutal</a>
+          <div class="flex flex-wrap gap-3 md:gap-4 mt-6 md:mt-0">
+            <a href="/orders#perfil" class="px-5 md:px-6 py-2 rounded-full border border-secondary bg-secondary text-white font-label-sm md:font-label-md text-label-sm md:text-label-md transition-all inline-block">Todos</a>
+            <a href="/orders#perfil" class="px-5 md:px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-sm md:font-label-md text-label-sm md:text-label-md transition-all hover:border-secondary hover:text-secondary inline-block">Floral</a>
+            <a href="/orders#perfil" class="px-5 md:px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-sm md:font-label-md text-label-sm md:text-label-md transition-all hover:border-secondary hover:text-secondary inline-block">Chocolate</a>
+            <a href="/orders#perfil" class="px-5 md:px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-sm md:font-label-md text-label-sm md:text-label-md transition-all hover:border-secondary hover:text-secondary inline-block">Frutal</a>
           </div>
         </div>
 
-        <div class="mb-24">
-          <div class="flex items-center gap-4 mb-12">
+        <div class="mb-16 md:mb-24">
+          <div class="flex items-center gap-4 mb-8 md:mb-12">
             <h3 class="font-headline-lg text-headline-lg text-primary">Donas de Autor</h3>
             <div class="h-px flex-grow bg-outline-variant"></div>
           </div>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
             <div class="group luxury-shadow bg-surface-container-lowest overflow-hidden transition-all duration-500 hover:-translate-y-2">
               <div class="relative aspect-square overflow-hidden image-zoom">
                 <img class="w-full h-full object-cover transition-transform duration-700" src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&q=80" alt="Lumière Noire" />
                 <div class="absolute top-4 right-4 bg-secondary-fixed text-on-secondary-fixed-variant px-3 py-1 font-label-sm text-label-sm">SIGNATURA</div>
               </div>
-              <div class="p-8">
+              <div class="p-6 md:p-8">
                 <div class="flex justify-between items-start mb-4">
                   <h4 class="font-headline-md text-headline-md text-primary">Lumière Noire</h4>
                   <span class="font-headline-md text-headline-md text-secondary">Q45</span>
@@ -62,7 +62,7 @@ import donaRosada from "../assets/dona-rosada.png";
               <div class="relative aspect-square overflow-hidden image-zoom">
                 <img class="w-full h-full object-cover transition-transform duration-700" src={donaRosada.src} alt="Rosa Silvestre" />
               </div>
-              <div class="p-8">
+              <div class="p-6 md:p-8">
                 <div class="flex justify-between items-start mb-4">
                   <h4 class="font-headline-md text-headline-md text-primary">Rosa Silvestre</h4>
                   <span class="font-headline-md text-headline-md text-secondary">Q40</span>
@@ -75,7 +75,7 @@ import donaRosada from "../assets/dona-rosada.png";
               <div class="relative aspect-square overflow-hidden image-zoom">
                 <img class="w-full h-full object-cover transition-transform duration-700" src="/dona-naranja.png" alt="Citrus Bliss" />
               </div>
-              <div class="p-8">
+              <div class="p-6 md:p-8">
                 <div class="flex justify-between items-start mb-4">
                   <h4 class="font-headline-md text-headline-md text-primary">Citrus Bliss</h4>
                   <span class="font-headline-md text-headline-md text-secondary">Q42</span>
@@ -88,7 +88,7 @@ import donaRosada from "../assets/dona-rosada.png";
         </div>
 
         <div>
-          <div class="flex items-center gap-4 mb-12">
+          <div class="flex items-center gap-4 mb-8 md:mb-12">
             <h3 class="font-headline-lg text-headline-lg text-primary">Donas de Temporada</h3>
             <div class="h-px flex-grow bg-outline-variant"></div>
           </div>
@@ -97,7 +97,7 @@ import donaRosada from "../assets/dona-rosada.png";
               <div class="md:w-1/2 overflow-hidden image-zoom">
                 <img class="w-full h-full object-cover transition-transform duration-700" src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&q=80" alt="Dona Clásica" />
               </div>
-              <div class="md:w-1/2 p-10 flex flex-col justify-center">
+              <div class="md:w-1/2 p-6 md:p-10 flex flex-col justify-center">
                 <span class="font-label-sm text-label-sm text-secondary uppercase mb-4">Edición Limitada</span>
                 <h4 class="font-headline-md text-headline-md text-primary mb-4">Dona Clásica Francesa</h4>
                 <p class="text-on-surface-variant font-body-md text-body-md mb-6">Masa brioche fermentada por 48 horas, glaseado de vainilla de Papantla y decoración artesanal.</p>
@@ -111,7 +111,7 @@ import donaRosada from "../assets/dona-rosada.png";
               <div class="md:w-1/2 overflow-hidden image-zoom">
                 <img class="w-full h-full object-cover transition-transform duration-700" src="/dona-frutos.png" alt="Dona Especial" />
               </div>
-              <div class="md:w-1/2 p-10 flex flex-col justify-center">
+              <div class="md:w-1/2 p-6 md:p-10 flex flex-col justify-center">
                 <span class="font-label-sm text-label-sm text-secondary uppercase mb-4">Nueva</span>
                 <h4 class="font-headline-md text-headline-md text-primary mb-4">Dona de Frutos Rojos</h4>
                 <p class="text-on-surface-variant font-body-md text-body-md mb-6">Glaseado de frutos rojos naturales, relleno de crema ligera y decoración de pétalos de rosa.</p>
@@ -126,7 +126,7 @@ import donaRosada from "../assets/dona-rosada.png";
       </div>
     </section>
 
-    <section class="py-section-padding-lg bg-primary-container text-white overflow-hidden relative">
+    <section class="py-section-padding-sm md:py-section-padding-lg bg-primary-container text-white overflow-hidden relative">
       <div class="absolute right-0 top-0 opacity-10 translate-x-1/4 -translate-y-1/4 pointer-events-none">
         <span class="font-display-lg text-[200px] leading-none select-none">LUMIÈRE</span>
       </div>

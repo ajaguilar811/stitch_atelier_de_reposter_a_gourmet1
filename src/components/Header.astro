@@ -19,38 +19,69 @@ const links = {
 ---
 
 <header class="w-full fixed top-0 left-0 z-50 bg-transparent transition-all duration-500" id="main-nav">
-  <div
-    class="max-w-container-max mx-auto px-margin-mobile md:px-section-padding-lg flex justify-between items-center h-24">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-section-padding-lg flex justify-between items-center h-24">
+    <button id="menu-toggle" class="md:hidden flex flex-col gap-1.5 p-2 cursor-pointer z-50" aria-label="Abrir menú">
+      <span class="block w-6 h-0.5 bg-primary transition-all duration-300 origin-center" id="bar1"></span>
+      <span class="block w-6 h-0.5 bg-primary transition-all duration-300" id="bar2"></span>
+      <span class="block w-6 h-0.5 bg-primary transition-all duration-300 origin-center" id="bar3"></span>
+    </button>
     <div class="hidden md:flex items-center gap-12">
-      <a href={links.menu}
-        class="font-headline-md text-headline-md uppercase tracking-widest text-primary hover:text-secondary transition-colors duration-300">{nav.menu}</a>
-      <a href={links.about}
-        class="font-headline-md text-headline-md uppercase tracking-widest text-primary hover:text-secondary transition-colors duration-300">{nav.about}</a>
+      <a href={links.menu} class="font-headline-md text-headline-md uppercase tracking-widest text-primary hover:text-secondary transition-colors duration-300">{nav.menu}</a>
+      <a href={links.about} class="font-headline-md text-headline-md uppercase tracking-widest text-primary hover:text-secondary transition-colors duration-300">{nav.about}</a>
     </div>
-    <a href="/"
-      class="text-headline-lg font-headline-lg text-primary tracking-tighter cursor-pointer transition-transform duration-500 hover:scale-105">LUMIÈRE</a>
+    <a href="/" class="text-headline-lg font-headline-lg text-primary tracking-tighter cursor-pointer transition-transform duration-500 hover:scale-105">LUMIÈRE</a>
     <div class="flex items-center gap-6">
-      <a href={links.orders}
-        class="hidden md:block font-headline-md text-headline-md uppercase tracking-widest text-primary hover:text-secondary transition-colors duration-300">{nav.orders}</a>
+      <a href={links.orders} class="hidden md:block font-headline-md text-headline-md uppercase tracking-widest text-primary hover:text-secondary transition-colors duration-300">{nav.orders}</a>
       <div class="flex items-center gap-4">
         <button class="material-symbols-outlined text-primary cursor-pointer hover:opacity-80">person</button>
         <button class="material-symbols-outlined text-primary cursor-pointer hover:opacity-80 relative">
           shopping_bag
-          <span
-            class="absolute -top-1 -right-1 bg-secondary text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full">2</span>
+          <span class="absolute -top-1 -right-1 bg-secondary text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full">2</span>
         </button>
       </div>
     </div>
   </div>
+  <div id="mobile-menu" class="fixed inset-0 bg-surface z-40 flex flex-col items-center justify-center gap-10 translate-x-full transition-transform duration-500 md:hidden">
+    <a href={links.menu} class="font-display-lg-mobile text-display-lg-mobile text-primary hover:text-secondary transition-colors" onclick="toggleMenu()">{nav.menu}</a>
+    <a href={links.about} class="font-display-lg-mobile text-display-lg-mobile text-primary hover:text-secondary transition-colors" onclick="toggleMenu()">{nav.about}</a>
+    <a href={links.orders} class="font-display-lg-mobile text-display-lg-mobile text-primary hover:text-secondary transition-colors" onclick="toggleMenu()">{nav.orders}</a>
+  </div>
 </header>
 
 <script>
+  let menuOpen = false;
+
+  window.toggleMenu = function () {
+    menuOpen = !menuOpen;
+    const menu = document.getElementById("mobile-menu");
+    const bar1 = document.getElementById("bar1");
+    const bar2 = document.getElementById("bar2");
+    const bar3 = document.getElementById("bar3");
+    const nav = document.getElementById("main-nav");
+
+    if (menuOpen) {
+      menu.classList.remove("translate-x-full");
+      bar1.classList.add("rotate-45", "translate-y-[7px]");
+      bar2.classList.add("opacity-0");
+      bar3.classList.add("-rotate-45", "-translate-y-[7px]");
+      nav.classList.add("bg-white");
+    } else {
+      menu.classList.add("translate-x-full");
+      bar1.classList.remove("rotate-45", "translate-y-[7px]");
+      bar2.classList.remove("opacity-0");
+      bar3.classList.remove("-rotate-45", "-translate-y-[7px]");
+      if (window.scrollY <= 50) {
+        nav.classList.remove("bg-white", "luxury-shadow");
+      }
+    }
+  };
+
   window.addEventListener("scroll", () => {
     const nav = document.getElementById("main-nav");
     if (window.scrollY > 50) {
       nav.classList.add("bg-white", "luxury-shadow");
       nav.classList.remove("bg-transparent");
-    } else {
+    } else if (!menuOpen) {
       nav.classList.remove("bg-white", "luxury-shadow");
       nav.classList.add("bg-transparent");
     }
